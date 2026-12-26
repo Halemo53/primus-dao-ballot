@@ -1,0 +1,6 @@
+{
+  "name": "Primus DAO Ballot",
+  "description": "Privacy-preserving off-chain DAO voting proofs powered by Primus zkTLS. Prove governance participation and voting-power thresholds without exposing your vote choice or wallet holdings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

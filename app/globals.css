@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-civic-stone: #EEF0F2;
+  --color-document-paper: #F9F9F7;
+  --color-document-tint: #F2F3F0;
+  --color-slate-ink: #1E293B;
+  --color-slate-body: #475569;
+  --color-slate-muted: #64748B;
+  --color-civic-indigo: #3730A3;
+  --color-civic-indigo-hover: #312E81;
+  --color-seal-vermilion: #B91C1C;
+  --color-rule-border: #D0D5DD;
+  --color-rule-muted: #E2E8F0;
+
+  --font-sans: var(--font-public-sans), "Public Sans", system-ui, sans-serif;
+  --font-serif: var(--font-libre-baskerville), "Libre Baskerville", Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #EEF0F2;
+    color: #1E293B;
+  }
+
+  body {
+    background-color: #EEF0F2;
+    color: #1E293B;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.civic-stamp {
+  box-shadow: inset 0 0 0 1px currentColor;
+}
+
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body, html {
+    background: #FFFFFF !important;
+  }
+  .print-document {
+    border: 1px solid #1E293B !important;
+    background: #FFFFFF !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+}
